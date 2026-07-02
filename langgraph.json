@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "career_intelligence": "./agents/orchestrator.py:career_intelligence_graph",
+    "quick_profile": "./agents/orchestrator.py:quick_profile_graph"
+  },
+  "env": ".env"
+}
